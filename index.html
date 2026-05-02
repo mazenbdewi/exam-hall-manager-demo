@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ديمو نظام توزيع القاعات الامتحانية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="shape shape-a"></div>
+      <div class="shape shape-b"></div>
+
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-logo">🎓</div>
+          <div>
+            <p class="brand-subtitle">الجامعة الافتراضية السورية</p>
+            <h1>نظام توزيع القاعات الامتحانية</h1>
+          </div>
+        </div>
+        <div class="badges">
+          <span>ديمو العرض</span>
+          <span class="success">جاهز للشرح</span>
+        </div>
+      </header>
+
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="eyebrow">✨ عرض تفاعلي مختصر لميزات النظام</div>
+          <h2>من قوائم الطلاب إلى القاعات والمراقبين بتسلسل واضح</h2>
+          <p>
+            ديمو بصري يوضح دورة العمل الكاملة: رفع طلاب المواد، توليد البرنامج،
+            توزيع الطلاب، توزيع المراقبين، الاستعلامات العامة، والتقارير الرسمية.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn primary">ابدأ العرض</a>
+            <a href="#workflow" class="btn secondary">مشاهدة الميزات</a>
+          </div>
+        </div>
+
+        <div class="mock-browser">
+          <div class="browser-head">
+            <div class="dots">
+              <span></span><span></span><span></span>
+            </div>
+            <small>adminpanel/demo</small>
+          </div>
+          <div class="browser-content">
+            <div class="screen-title">
+              <span>📊</span>
+              <div>
+                <h3>لوحة العمليات الأساسية</h3>
+                <p>المهك — الفصل الأول 2026-2027</p>
+              </div>
+            </div>
+            <div class="mini-stats">
+              <div><small>قوائم جاهزة</small><strong>18</strong></div>
+              <div><small>طلاب</small><strong>615</strong></div>
+              <div><small>قاعات مستخدمة</small><strong>9</strong></div>
+              <div><small>مراقبون</small><strong>42</strong></div>
+            </div>
+            <div class="success-alert">✅ البرنامج جاهز للتوزيع بدون تعارضات حرجة.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section">
+      <div class="section-heading">
+        <h2>كيف يعمل النظام؟</h2>
+        <p>التسلسل مصمم حتى لا تختلط خطوات التوليد، توزيع الطلاب، وتوزيع المراقبين.</p>
+      </div>
+
+      <div class="workflow">
+        <article><span>1</span><h3>قوائم طلاب المواد</h3><p>رفع المستجدين والحملة لكل مادة قبل توليد المسودة.</p></article>
+        <article><span>2</span><h3>توليد البرنامج</h3><p>رزنامة أسبوعية تراعي العطل والتعارضات والمواد الأساسية.</p></article>
+        <article><span>3</span><h3>توزيع القاعات</h3><p>توزيع شامل حسب الكلية مع كشف العجز والطلاب غير الموزعين.</p></article>
+        <article><span>4</span><h3>توزيع المراقبين</h3><p>توزيع على القاعات المستخدمة فعليًا مع تقارير حسب اليوم والقاعة والمراقب.</p></article>
+      </div>
+    </section>
+
+    <section class="section stats-row">
+      <article><div>📋</div><h3>دورة عمل واضحة</h3><strong>7 خطوات</strong><p>من قوائم الطلاب حتى تقارير التوزيع النهائية.</p></article>
+      <article><div>🛡️</div><h3>أمان الإدارة</h3><strong>PIN + سجل</strong><p>تسجيل العمليات مع المستخدم و IP وحماية دخول إضافية.</p></article>
+      <article><div>📄</div><h3>تقارير رسمية</h3><strong>PDF / Excel</strong><p>شعار الجامعة، اسم الكلية، وتنسيق عربي مناسب للطباعة.</p></article>
+      <article><div>🔎</div><h3>استعلامات عامة</h3><strong>طلاب ومراقبون</strong><p>صفحات خارج لوحة التحكم وسريعة على الجوال.</p></article>
+    </section>
+
+    <section id="features" class="section">
+      <div class="feature-panel">
+        <div class="panel-header">
+          <div>
+            <h2>ميزات النظام في العرض</h2>
+            <p>اختر ميزة لعرض شاشة ديمو مختصرة تشرحها.</p>
+          </div>
+          <div class="tabs" id="tabs"></div>
+        </div>
+
+        <div class="feature-grid">
+          <aside class="feature-info">
+            <span id="featureBadge"></span>
+            <h3 id="featureTitle"></h3>
+            <p id="featureDescription"></p>
+            <div id="featureBullets" class="bullet-list"></div>
+          </aside>
+
+          <div class="feature-preview">
+            <div id="featureCards" class="feature-cards"></div>
+
+            <div class="preview-card">
+              <div class="preview-head">
+                <h4>معاينة شاشة النظام</h4>
+                <span>نشط</span>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-card-head">
+                  <div>
+                    <strong>رياضيات هندسية 1</strong>
+                    <p>قسم الاتصالات — السنة الأولى — الفصل الأول</p>
+                  </div>
+                  <span>مادة أساسية</span>
+                </div>
+
+                <div class="exam-meta">
+                  <span>🕘 09:00 - 11:00</span>
+                  <span>📍 مدرج A</span>
+                  <span>👥 126 طالب</span>
+                </div>
+              </div>
+
+              <div class="warning-alert">
+                ⚠️ تظهر التنبيهات هنا عند وجود تعارضات، نقص قاعات، أو نقص مراقبين.
+              </div>
+
+              <div class="preview-actions">
+                <button>⬇️ تصدير PDF</button>
+                <button class="light">عرض التفاصيل</button>
+              </div>
+            </div>
+
+            <p id="featureSummary" class="summary-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div>
+        <h2>رسالة عرض مختصرة</h2>
+        <p>
+          النظام ينظم دورة الامتحانات كاملة للكلية: من تجهيز قوائم الطلاب،
+          توليد البرنامج، توزيع القاعات، توزيع المراقبين، وحتى الاستعلامات والتقارير الرسمية.
+        </p>
+      </div>
+      <div class="selling-points">
+        <strong>نقاط البيع الرئيسية:</strong>
+        <ul>
+          <li>تقليل التعارضات اليدوية في البرامج الامتحانية.</li>
+          <li>كشف مشاكل السعة والطلاب غير الموزعين فورًا.</li>
+          <li>توزيع مراقبين حسب الشروط والاحتياج الحقيقي للقاعات.</li>
+          <li>تقارير رسمية جاهزة للطباعة والاستعلام العام للطلاب والمراقبين.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="demo.js"></script>
+</body>
+</html>
